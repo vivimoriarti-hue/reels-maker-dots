@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Reels Maker: проверка монтажа</title>
+<script src="./gsap.min.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090b17}#reels-smoke{width:360px;height:640px;position:relative;background:radial-gradient(ellipse at 30% 25%,#1e3659,#090b17 68%);overflow:hidden}
+#word{position:absolute;left:34px;top:136px;color:#f5f8ff;font:700 30px sans-serif}#word b{color:#43e8ff}
+#frame{position:absolute;left:45px;top:228px;width:220px;height:174px;border:3px solid #43e8ff;border-radius:24px;box-shadow:0 0 38px #43e8ff75;background:linear-gradient(145deg,#213b60,#101122);display:grid;place-items:center}
+#icon{color:#ff368c;font:700 66px sans-serif}#pulse{position:absolute;left:72px;top:440px;width:158px;height:6px;border-radius:4px;background:#ffd878;transform-origin:left}
+</style>
+<main id="reels-smoke" data-composition-id="reels-smoke" data-start="0" data-duration="6" data-width="360" data-height="640">
+<div id="word">Пробный <b>кадр</b></div><div id="frame"><div id="icon">►</div></div><div id="pulse"></div></main>
+<script>window.__timelines=window.__timelines||{};window.__timelines["reels-smoke"]=gsap.timeline({paused:true}).from("#frame",{y:45,opacity:0,duration:.65,ease:"power3.out"},0).from("#icon",{scale:.35,opacity:0,duration:.6},.5).from("#pulse",{scaleX:0,duration:4,ease:"none"},1).to("#frame",{scale:1.08,y:-12,duration:.5},4.6).to("#frame",{scale:1,y:0,duration:.6},5.4);</script></html>
